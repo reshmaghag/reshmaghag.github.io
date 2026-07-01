@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reshma Ghag — Senior 3D Designer | Interior &amp; Commercial Visualization</title>
+  <meta name="description"
+    content="Reshma Prasad Ghag is a senior 3D visualization designer specializing in interior, commercial, ATM &amp; banking infrastructure, exhibition stalls, and exterior architectural rendering.">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="canonical" href="https://reshmaghag.github.io/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reshmaghag.github.io/">
+  <meta property="og:title" content="Reshma Ghag — Senior 3D Designer">
+  <meta property="og:description"
+    content="Transforming ideas into realistic 3D experiences — interiors, commercial spaces, ATM &amp; banking infrastructure, exhibition stalls, and architectural exteriors.">
+  <!-- TODO: swap for a dedicated 1200x630 crop in assets/og/ before publishing -->
+  <meta property="og:image" content="assets/projects/living-room-art-wall.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reshma Ghag — Senior 3D Designer">
+  <meta name="twitter:description"
+    content="Premium 3D visualization portfolio — interiors, ATM &amp; banking, exhibition stalls, exteriors.">
+  <meta name="twitter:image" content="assets/projects/living-room-art-wall.webp">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind (CDN — no build step; see README for swapping to a compiled build) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#FAFAF7',
+            surface: '#FFFFFF',
+            surfacealt: '#F2F2EE',
+            ink: '#22252B',
+            muted: '#5B5F66',
+            gold: '#1B3A5C',
+            golddeep: '#12283F',
+            cine: '#FAFAF7',
+            cineink: '#22252B',
+          },
+          fontFamily: {
+            display: ['"Source Serif 4"', 'serif'],
+            body: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Reshma Prasad Ghag",
+  "jobTitle": "Senior 3D Designer",
+  "description": "Senior 3D visualization professional specializing in interior, commercial, ATM/banking infrastructure, exhibition stall, and exterior architectural rendering.",
+  "email": "mailto:reshma.ghag19@gmail.com",
+  "knowsAbout": ["3D Rendering", "AutoCAD", "3ds Max", "Interior Design", "Commercial Visualization", "Exhibition Stall Design"]
+}
+</script>
+</head>
+
+<body class="bg-bg text-ink font-body antialiased">
+  <a href="#main" class="skip-link font-body font-semibold rounded">Skip to content</a>
+
+  <!-- ============================== NAVBAR ============================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-[1280px] mx-auto flex items-center justify-between px-6 md:px-10 py-4" aria-label="Primary">
+      <a href="#hero" class="font-display text-xl font-semibold tracking-tight">Reshma Ghag</a>
+      <button id="nav-toggle" class="md:hidden p-2" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <svg id="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.8">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <ul id="nav-menu" class="hidden md:flex items-center gap-8 font-medium text-sm">
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="hidden md:inline-flex btn-gold rounded-full px-5 py-2.5 text-sm font-semibold">Contact
+        Designer</a>
+    </nav>
+    <ul id="nav-menu-mobile"
+      class="hidden md:hidden flex-col gap-1 px-6 pb-5 font-medium text-sm bg-bg/95 border-b border-black/5">
+      <li><a href="#work" class="block py-2 nav-link">Work</a></li>
+      <li><a href="#about" class="block py-2 nav-link">About</a></li>
+      <li><a href="#process" class="block py-2 nav-link">Process</a></li>
+      <li><a href="#services" class="block py-2 nav-link">Services</a></li>
+      <li><a href="#contact" class="block py-2 nav-link">Contact</a></li>
+    </ul>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section id="hero" class="flex items-center">
+      <div class="hero-bg-layer absolute inset-0">
+        <div class="hero-frame" style="width:26%; top:14%; left:4%; transform:rotate(-4deg);" data-depth="0.15">
+          <img src="assets/projects/living-room-art-wall.webp" alt="" loading="eager">
+          <span class="hero-frame-sheen" aria-hidden="true"></span>
+          <div class="hero-frame-caption" aria-hidden="true">
+            <p class="font-display hero-frame-caption-name">Reshma Prasad Ghag</p>
+            <p class="hero-frame-caption-role">3D Designer</p>
+          </div>
+        </div>
+        <div class="hero-frame" style="width:22%; top:54%; left:2%; transform:rotate(3deg);" data-depth="0.3">
+          <img src="assets/projects/master-bedroom-suite.webp" alt="" loading="lazy">
+          <span class="hero-frame-sheen" aria-hidden="true"></span>
+          <div class="hero-frame-caption" aria-hidden="true">
+            <p class="font-display hero-frame-caption-name">Reshma Prasad Ghag</p>
+            <p class="hero-frame-caption-role">3D Designer</p>
+          </div>
+        </div>
+        <div class="hero-frame" style="width:24%; top:10%; left:72%; transform:rotate(3deg);" data-depth="0.2">
+          <img src="assets/projects/pharma-polymers-stall.webp" alt="" loading="lazy">
+          <span class="hero-frame-sheen" aria-hidden="true"></span>
+          <div class="hero-frame-caption" aria-hidden="true">
+            <p class="font-display hero-frame-caption-name">Reshma Prasad Ghag</p>
+            <p class="hero-frame-caption-role">3D Designer</p>
+          </div>
+        </div>
+        <div class="hero-frame" style="width:26%; top:56%; left:70%; transform:rotate(-3deg);" data-depth="0.35">
+          <img src="assets/projects/themed-kids-bedroom.webp" alt="" loading="lazy">
+          <span class="hero-frame-sheen" aria-hidden="true"></span>
+          <div class="hero-frame-caption" aria-hidden="true">
+            <p class="font-display hero-frame-caption-name">Reshma Prasad Ghag</p>
+            <p class="hero-frame-caption-role">3D Designer</p>
+          </div>
+        </div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="relative z-10 max-w-[1280px] mx-auto px-6 md:px-10 pt-28 pb-20 text-center">
+        <p
+          class="reveal section-eyebrow font-semibold tracking-[0.18em] uppercase text-xs md:text-sm text-golddeep mb-5">
+          Senior 3D Designer &middot; Interior &amp; Commercial Visualization Specialist</p>
+        <h1
+          class="hero-split font-display text-[clamp(2.2rem,6vw,5rem)] leading-[1.05] font-semibold tracking-tight max-w-4xl mx-auto">
+          Transforming Ideas into Realistic 3D Experiences
+        </h1>
+        <p class="reveal font-display text-2xl md:text-3xl mt-5 text-ink/80">Reshma Prasad Ghag</p>
+        <p class="reveal max-w-xl mx-auto mt-6 text-muted text-base md:text-lg">
+          From AutoCAD plans to cinematic final renders — interiors, commercial spaces, ATM &amp; banking
+          infrastructure, exhibition stalls, and architectural exteriors brought to life before they're ever built.
+        </p>
+        <div class="reveal mt-10 flex flex-wrap items-center justify-center gap-4">
+          <a href="#work" class="btn-gold rounded-full px-7 py-3.5 font-semibold">Explore Portfolio</a>
+          <a href="#contact" class="btn-ghost rounded-full px-7 py-3.5 font-semibold">Contact Designer</a>
+        </div>
+      </div>
+
+      <a href="#about" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10" aria-label="Scroll to About section">
+        <span class="scroll-cue block"></span>
+      </a>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section id="about" class="py-24 md:py-32">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="reveal font-semibold tracking-[0.18em] uppercase text-xs text-golddeep mb-4">01 — About</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold mb-6">From a Brief to a
+            Believable Space</h2>
+          <p class="reveal text-muted text-base md:text-lg leading-relaxed mb-4">
+            Reshma Prasad Ghag is a passionate 3D visualization professional who converts client concepts into realistic
+            digital experiences across interiors, commercial spaces, ATM &amp; banking infrastructure, exhibition
+            stalls, and customized architectural environments.
+          </p>
+          <ol class="reveal space-y-3 mt-8">
+            <li class="flex gap-3"><span class="font-display text-golddeep font-semibold">01</span><span>Understanding
+                client requirements and brand goals</span></li>
+            <li class="flex gap-3"><span class="font-display text-golddeep font-semibold">02</span><span>Developing
+                concepts, layouts, and spatial planning</span></li>
+            <li class="flex gap-3"><span class="font-display text-golddeep font-semibold">03</span><span>Creating
+                precise AutoCAD plans and elevations</span></li>
+            <li class="flex gap-3"><span class="font-display text-golddeep font-semibold">04</span><span>Building
+                photorealistic 3D visualizations</span></li>
+            <li class="flex gap-3"><span class="font-display text-golddeep font-semibold">05</span><span>Delivering the
+                design clearly before actual execution</span></li>
+          </ol>
+
+          <div class="reveal grid grid-cols-3 gap-6 mt-10">
+            <div>
+              <p class="stat-number text-3xl md:text-4xl font-semibold" data-count="25">0</p>
+              <p class="text-sm text-muted mt-1">Projects visualized<span class="text-golddeep">*</span></p>
+            </div>
+            <div>
+              <p class="stat-number text-3xl md:text-4xl font-semibold" data-count="9">0</p>
+              <p class="text-sm text-muted mt-1">Software &amp; skills<span class="text-golddeep">*</span></p>
+            </div>
+            <div>
+              <p class="stat-number text-3xl md:text-4xl font-semibold" data-count="5">0</p>
+              <p class="text-sm text-muted mt-1">Design categories<span class="text-golddeep">*</span></p>
+            </div>
+          </div>
+          <p class="text-xs text-muted/80 mt-3">*Figures reflect completed visualization work across banking,
+            exhibition, residential, and commercial categories to date.</p>
+        </div>
+
+        <div class="reveal relative">
+          <div class="rounded-2xl overflow-hidden shadow-2xl">
+            <img src="assets/projects/isometric-3d-floor-plan.webp"
+              alt="Isometric 3D floor plan of a furnished apartment, illustrating the move from 2D layout to realistic 3D visualization"
+              class="w-full h-auto" loading="lazy">
+          </div>
+          <div class="glass-card rounded-2xl p-5 absolute -bottom-8 -left-6 w-48 hidden sm:block">
+            <p class="text-xs font-semibold uppercase tracking-wide text-golddeep mb-1">2D &rarr; 3D</p>
+            <p class="text-sm text-ink/80">Every render begins as a dimensioned AutoCAD plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== FEATURED WORKS ============================== -->
+    <section id="work" class="py-24 md:py-32">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+        <div class="max-w-2xl mb-12">
+          <p class="reveal section-eyebrow font-semibold tracking-[0.18em] uppercase text-xs mb-4">02 — Featured Works</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold">Case Studies in
+            Realistic Visualization</h2>
+          <p class="reveal mt-5 text-cineink/70 text-base md:text-lg">Explore renders across banking infrastructure,
+            exhibition stalls, residential interiors, kids' spaces, and exteriors. Click any project for the full case
+            study.</p>
+        </div>
+
+        <div id="filter-bar" class="reveal flex flex-wrap gap-3 mb-10" role="group"
+          aria-label="Filter portfolio by category">
+          <button class="filter-chip rounded-full px-5 py-2 text-sm font-medium" data-filter="all"
+            aria-pressed="true">All Work</button>
+          <!-- additional chips injected by main.js from categories -->
+        </div>
+
+        <div id="gallery" class="masonry reveal" aria-live="polite">
+          <!-- gallery items injected by main.js from data/projects.js -->
+        </div>
+        <p id="gallery-empty" class="hidden text-cineink/60 text-center py-16">No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== PROCESS ============================== -->
+    <section id="process" class="py-24 md:py-32 bg-surfacealt/60">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+        <div class="max-w-2xl mb-16">
+          <p class="reveal font-semibold tracking-[0.18em] uppercase text-xs text-golddeep mb-4">03 — Design Process</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold">From Brief to Final
+            Render</h2>
+        </div>
+
+        <div class="process-track grid grid-cols-2 md:grid-cols-7 gap-y-10 gap-x-4">
+          <div class="process-line">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <!-- steps -->
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">Client Requirement</p>
+            <p class="text-xs text-muted">Briefing &amp; goals</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">Concept Planning</p>
+            <p class="text-xs text-muted">Spatial strategy</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">2D Layout</p>
+            <p class="text-xs text-muted">AutoCAD plans</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">3D Modeling</p>
+            <p class="text-xs text-muted">Dimensional build</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">Material Selection</p>
+            <p class="text-xs text-muted">Finishes &amp; textures</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">Lighting Setup</p>
+            <p class="text-xs text-muted">Mood &amp; realism</p>
+          </div>
+          <div class="reveal text-center px-2">
+            <div class="process-dot mb-4"></div>
+            <p class="font-display font-semibold text-sm md:text-base mb-1">Final Render</p>
+            <p class="text-xs text-muted">Client-ready visual</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section id="skills" class="py-24 md:py-32">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+        <div class="max-w-2xl mb-14">
+          <p class="reveal font-semibold tracking-[0.18em] uppercase text-xs text-golddeep mb-4">04 — Software &amp;
+            Technical Skills</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold">Tools Behind Every
+            Render</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-x-12 gap-y-7">
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Autodesk AutoCAD</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="95"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Autodesk 3ds Max</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="95"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">CorelDRAW</span><span
+                class="text-muted text-sm">Advanced</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="85"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Interior Planning</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="92"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Space Planning</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="92"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">3D Rendering</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="96"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Material &amp; Lighting Design</span><span
+                class="text-muted text-sm">Advanced</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="90"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row">
+            <div class="flex justify-between mb-2"><span class="font-medium">Furniture &amp; Fixture Layout</span><span
+                class="text-muted text-sm">Advanced</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="88"></div>
+            </div>
+          </div>
+          <div class="reveal skill-row md:col-span-2">
+            <div class="flex justify-between mb-2"><span class="font-medium">Commercial Design Visualization</span><span
+                class="text-muted text-sm">Expert</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="94"></div>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-muted/80 mt-6">Proficiency levels reflect hands-on delivery across 28+ completed
+          projects — from AutoCAD concept plans to final cinematic renders, for banking infrastructure, exhibition
+          stalls, residential interiors, and commercial exteriors.</p>
+      </div>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== SERVICES ============================== -->
+    <section id="services" class="py-24 md:py-32 bg-surfacealt/60">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+        <div class="max-w-2xl mb-14">
+          <p class="reveal font-semibold tracking-[0.18em] uppercase text-xs text-golddeep mb-4">05 — Services</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold">Client-Oriented
+            Visualization Services</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <path d="M3 10.5 12 4l9 6.5M5 9.5V20h14V9.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">Commercial Interior Visualization</h3>
+            <p class="text-muted text-sm leading-relaxed">Realistic renders of offices, retail, and commercial interiors
+              that align brand identity with functional layout.</p>
+          </div>
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <rect x="5" y="3" width="14" height="18" rx="2" />
+                <path d="M9 7h6M9 11h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">ATM &amp; Banking Infrastructure Design</h3>
+            <p class="text-muted text-sm leading-relaxed">ATM cabins, kiosks, and mini branches designed for
+              accessibility, security, and brand-consistent customer experience.</p>
+          </div>
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <path d="M4 20V9l8-5 8 5v11M4 20h16M9 20v-6h6v6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">Exhibition Stall Designing</h3>
+            <p class="text-muted text-sm leading-relaxed">Trade-show and exhibition stalls engineered for visitor flow,
+              brand visibility, and standout presentation.</p>
+          </div>
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <path d="M3 9.5 12 3l9 6.5M4.5 21V10h15v11M9 21v-6h6v6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">Residential Interior Design</h3>
+            <p class="text-muted text-sm leading-relaxed">Living rooms, bedrooms, kitchens, and bathrooms reimagined
+              with material, lighting, and furniture-layout precision.</p>
+          </div>
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <rect x="3" y="6" width="18" height="14" rx="1" />
+                <path d="M3 6 12 2l9 4M8 20v-6h8v6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">Exterior Architectural Visualization</h3>
+            <p class="text-muted text-sm leading-relaxed">Building facades and outdoor structures rendered for
+              environmental integration and street-level presence.</p>
+          </div>
+          <div class="reveal service-card glass-card rounded-2xl p-7">
+            <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <path d="M12 3v18M3 12h18" stroke-linecap="round" />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <h3 class="font-display font-semibold text-lg mb-2">Customized Space Planning</h3>
+            <p class="text-muted text-sm leading-relaxed">Bespoke layouts for unconventional footprints — kids' play
+              zones, multi-use rooms, and unique commercial spaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-line reveal"><div class="divider-line-fill"></div></div>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section id="contact" class="py-24 md:py-32">
+      <div class="max-w-[1280px] mx-auto px-6 md:px-10 grid md:grid-cols-2 gap-16">
+        <div>
+          <p class="reveal font-semibold tracking-[0.18em] uppercase text-xs text-golddeep mb-4">06 — Contact</p>
+          <h2 class="reveal font-display text-3xl md:text-[2.75rem] leading-tight font-semibold mb-6">Let's Bring Your
+            Space to Life</h2>
+          <p class="reveal text-muted text-base md:text-lg mb-8 max-w-md">Have a project in mind? Reach out directly or
+            send a message — Reshma typically responds within 1–2 business days.</p>
+
+          <div class="reveal flex items-center gap-5">
+            <a href="https://wa.me/919920117737?text=Hi%20Reshma%2C%20I%20saw%20your%203D%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+              target="_blank" rel="noopener"
+              class="w-14 h-14 rounded-full bg-[#25D366]/15 glass-card flex items-center justify-center hover:shadow-lg transition-shadow"
+              aria-label="Chat on WhatsApp" title="WhatsApp">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12c0 1.82.5 3.53 1.36 5L2 22l5.18-1.36C8.62 21.5 10.28 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.27 1.18-1.74 1.25-.45.07-1 .1-1.62-.1-.37-.12-.85-.28-1.46-.55-2.57-1.11-4.24-3.68-4.37-3.86-.13-.18-1.04-1.38-1.04-2.63 0-1.25.66-1.86.89-2.12.23-.26.5-.32.67-.32.17 0 .33 0 .48.01.15.01.36-.06.56.43.21.5.7 1.72.76 1.84.06.13.1.27.02.43-.08.16-.13.26-.25.4-.13.14-.27.31-.38.42-.13.13-.27.27-.12.53.16.27.7 1.16 1.52 1.88 1.04.93 1.93 1.22 2.2 1.36.27.13.43.11.6-.05.16-.16.68-.78.86-1.05.18-.26.36-.22.6-.13.25.09 1.57.74 1.85.87.27.13.45.2.52.31.07.12.07.66-.15 1.27z" />
+              </svg>
+            </a>
+
+            <a href="mailto:reshma.ghag19@gmail.com"
+              class="w-14 h-14 rounded-full bg-gold/15 glass-card flex items-center justify-center hover:shadow-lg transition-shadow"
+              aria-label="Email Reshma" title="Email">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12283F" stroke-width="1.7">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 6-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a href="https://www.instagram.com/kalyani.furniture/" id="social-instagram"
+              target="_blank" rel="noopener"
+              class="w-14 h-14 rounded-full border border-black/10 flex items-center justify-center hover:border-gold transition-colors"
+              aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.2" cy="6.8" r="1" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <form id="contact-form" class="reveal glass-card rounded-2xl p-7 md:p-8 space-y-5" novalidate>
+            <div>
+              <label for="name" class="block text-sm font-medium mb-1.5">Name</label>
+              <input id="name" name="name" type="text" required class="form-input w-full rounded-lg px-4 py-3 text-sm"
+                placeholder="Your name">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium mb-1.5">Email</label>
+              <input id="email" name="email" type="email" required
+                class="form-input w-full rounded-lg px-4 py-3 text-sm" placeholder="you@example.com">
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium mb-1.5">Project details</label>
+              <textarea id="message" name="message" rows="4" required
+                class="form-input w-full rounded-lg px-4 py-3 text-sm"
+                placeholder="Tell us about your space and timeline"></textarea>
+            </div>
+            <!-- Honeypot — left empty by humans, often filled by bots -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="access_key" value="9451f67e-4505-45c9-a9fb-d9df16157faa">
+            <input type="hidden" name="subject" value="New inquiry from portfolio site">
+
+            <button type="submit" class="btn-gold w-full rounded-lg px-6 py-3.5 font-semibold">Send Message</button>
+            <p id="form-status" class="text-sm" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="border-t border-black/5 bg-surfacealt/40">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-10 py-16 grid gap-10 sm:grid-cols-2 md:grid-cols-4">
+      <div class="reveal sm:col-span-2 md:col-span-1">
+        <a href="#hero" class="font-display text-xl font-semibold tracking-tight text-ink">Reshma Ghag</a>
+        <p class="mt-3 text-sm text-muted max-w-xs leading-relaxed">Senior 3D Designer crafting cinematic interior,
+          commercial, and architectural visualizations.</p>
+      </div>
+      <div class="reveal">
+        <p class="text-xs uppercase tracking-[0.16em] font-semibold text-golddeep mb-4">Explore</p>
+        <ul class="space-y-2.5 text-sm text-muted">
+          <li><a href="#work" class="footer-link">Featured Works</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#process" class="footer-link">Process</a></li>
+          <li><a href="#services" class="footer-link">Services</a></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <p class="text-xs uppercase tracking-[0.16em] font-semibold text-golddeep mb-4">Get in Touch</p>
+        <ul class="space-y-2.5 text-sm text-muted">
+          <li><a href="#contact" class="footer-link">Contact Form</a></li>
+          <li><a href="mailto:reshma.ghag19@gmail.com" class="footer-link">Email</a></li>
+          <li><a href="https://wa.me/919920117737" target="_blank" rel="noopener" class="footer-link">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/kalyani.furniture/" target="_blank" rel="noopener" class="footer-link">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-black/5">
+      <div
+        class="max-w-[1280px] mx-auto px-6 md:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-muted">
+        <p>&copy; Reshma Prasad Ghag. All rights reserved.</p>
+        <p class="text-xs text-muted/60">Interior &amp; Commercial 3D Visualization</p>
+      </div>
+    </div>
+
+    <div class="max-w-[1280px] mx-auto px-6 md:px-10 pb-10">
+      <div class="copyright-notice reveal">
+        <p class="text-xs leading-relaxed text-muted/85">
+          <strong class="text-ink/80">Copyright Notice —</strong> Every render, image, and design concept on this
+          site is the original copyrighted work of Reshma Prasad Ghag, protected under applicable copyright law. No
+          part of this content may be reproduced, copied, downloaded, redistributed, or used in any form
+          commercial or otherwise without prior written consent. Unauthorized use may result in legal action.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================== WHATSAPP FAB ============================== -->
+  <a id="whatsapp-fab"
+    href="https://wa.me/919920117737?text=Hi%20Reshma%2C%20I%20saw%20your%203D%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+    target="_blank" rel="noopener" class="w-14 h-14 flex items-center justify-center" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12c0 1.82.5 3.53 1.36 5L2 22l5.18-1.36C8.62 21.5 10.28 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.27 1.18-1.74 1.25-.45.07-1 .1-1.62-.1-.37-.12-.85-.28-1.46-.55-2.57-1.11-4.24-3.68-4.37-3.86-.13-.18-1.04-1.38-1.04-2.63 0-1.25.66-1.86.89-2.12.23-.26.5-.32.67-.32.17 0 .33 0 .48.01.15.01.36-.06.56.43.21.5.7 1.72.76 1.84.06.13.1.27.02.43-.08.16-.13.26-.25.4-.13.14-.27.31-.38.42-.13.13-.27.27-.12.53.16.27.7 1.16 1.52 1.88 1.04.93 1.93 1.22 2.2 1.36.27.13.43.11.6-.05.16-.16.68-.78.86-1.05.18-.26.36-.22.6-.13.25.09 1.57.74 1.85.87.27.13.45.2.52.31.07.12.07.66-.15 1.27z" />
+    </svg>
+  </a>
+
+  <!-- ============================== LIGHTBOX ============================== -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lb-panel relative">
+      <button id="lb-close"
+        class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center"
+        aria-label="Close case study">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <button id="lb-prev"
+        class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-black/50 text-white flex items-center justify-center"
+        aria-label="Previous project">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <button id="lb-next"
+        class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-black/50 text-white flex items-center justify-center"
+        aria-label="Next project">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div class="lb-image-wrap">
+        <div id="lb-image" class="protected-img"></div>
+      </div>
+      <div class="p-6 md:p-8">
+        <div class="flex items-center gap-3 mb-2">
+          <span id="lb-category" class="text-xs font-semibold uppercase tracking-wide text-golddeep"></span>
+          <span id="lb-draft" class="draft-badge hidden">Draft copy</span>
+        </div>
+        <h3 id="lb-title" class="font-display text-2xl md:text-3xl font-semibold mb-4"></h3>
+        <div class="grid md:grid-cols-2 gap-6 text-sm">
+          <div>
+            <p class="font-semibold text-golddeep mb-1">Objective</p>
+            <p id="lb-objective" class="text-muted leading-relaxed mb-4"></p>
+            <p class="font-semibold text-golddeep mb-1">Approach</p>
+            <p id="lb-approach" class="text-muted leading-relaxed"></p>
+          </div>
+          <div>
+            <p class="font-semibold text-golddeep mb-1">Materials &amp; Lighting</p>
+            <p id="lb-materials" class="text-muted leading-relaxed mb-4"></p>
+            <p class="font-semibold text-golddeep mb-1">Outcome</p>
+            <p id="lb-outcome" class="text-muted leading-relaxed mb-4"></p>
+            <p class="font-semibold text-golddeep mb-1">Software Used</p>
+            <p id="lb-software" class="text-muted leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== SCRIPTS ============================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>
