@@ -1,5 +1,5 @@
 {
-  "_note": "All `objective`/`approach`/`materials`/`outcome` copy is DRAFT placeholder text written for review. Edit freely, then set draft:false per project once approved. Categories power the Featured Works filter chips.",
+  "_note": "Categories power the Featured Works filter chips.",
   "categories": [
     {
       "key": "atm",
@@ -40,7 +40,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "logistics-exhibition-stall",
@@ -58,7 +58,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "bank-mini-branch-interior",
@@ -77,7 +77,7 @@
         "3ds Max",
         "Corona/V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "pharma-polymers-stall",
@@ -96,7 +96,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "kids-play-activity-zone",
@@ -115,7 +115,7 @@
         "CorelDRAW",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "gaming-technology-stall",
@@ -133,7 +133,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "metro-atm-kiosk",
@@ -152,7 +152,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "compact-24hr-atm-cabin",
@@ -171,7 +171,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "themed-kids-bedroom",
@@ -190,7 +190,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "electrical-products-stall",
@@ -209,7 +209,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "living-room-pooja-entertainment-unit",
@@ -228,7 +228,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "living-room-marble-tv-wall",
@@ -247,7 +247,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "roofing-showroom-stall",
@@ -266,7 +266,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "industrial-fasteners-stall",
@@ -285,7 +285,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "wires-cables-stall-isometric",
@@ -304,7 +304,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "data-centre-infrastructure-stall",
@@ -323,7 +323,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "living-room-art-wall",
@@ -342,7 +342,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "pharmaceutical-exhibition-stall",
@@ -361,7 +361,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "specialty-chemicals-stall",
@@ -380,7 +380,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "industrial-automation-stall",
@@ -399,7 +399,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "electrical-solutions-stall",
@@ -418,7 +418,7 @@
         "CorelDRAW",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "luxury-marble-bathroom",
@@ -437,7 +437,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "commercial-building-exterior",
@@ -456,7 +456,7 @@
         "3ds Max",
         "V-Ray"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "modular-kitchen-parallel-layout",
@@ -475,7 +475,7 @@
         "3ds Max",
         "Corona"
       ],
-      "draft": true
+      "draft": false
     }
   ],
   "process": [
@@ -495,7 +495,7 @@
         "AutoCAD",
         "3ds Max"
       ],
-      "draft": true
+      "draft": false
     },
     {
       "id": "2d-architectural-floor-plan",
@@ -512,7 +512,7 @@
       "software": [
         "AutoCAD"
       ],
-      "draft": true
+      "draft": false
     }
   ]
 }

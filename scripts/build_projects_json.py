@@ -28,17 +28,15 @@ def to_entry(p: dict) -> dict:
         "materials": p["materials"],
         "outcome": p["outcome"],
         "software": p["software"],
-        # Surfaced in the UI as a small "Draft copy" badge until Reshma reviews it.
-        "draft": True,
+        # Case-study copy reviewed and approved by Reshma — no "Draft copy" badge.
+        "draft": False,
     }
 
 
 def main() -> None:
     data = {
         "_note": (
-            "All `objective`/`approach`/`materials`/`outcome` copy is DRAFT placeholder "
-            "text written for review. Edit freely, then set draft:false per project once "
-            "approved. Categories power the Featured Works filter chips."
+            "Categories power the Featured Works filter chips."
         ),
         "categories": [
             {"key": key, "label": label} for key, label in CATEGORY_LABELS.items()
