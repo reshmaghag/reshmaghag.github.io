@@ -26,6 +26,118 @@ window.SITE_DATA = {
   ],
   "projects": [
     {
+      "id": "master-bedroom-suite",
+      "category": "residential",
+      "categoryLabel": "Residential Interiors",
+      "subcategory": "Bedroom",
+      "title": "Master Bedroom with Study Nook",
+      "image": "assets/projects/master-bedroom-suite.webp",
+      "alt": "Master bedroom with a sliding mirrored wardrobe, an integrated study desk, and warm cove ceiling lighting",
+      "objective": "Combine a relaxed sleeping zone with a functional work-from-home corner inside a single bedroom footprint.",
+      "approach": "Positioned a compact study desk beside the wardrobe run so it reads as part of the joinery rather than a separate furniture addition, keeping the bed wall uncluttered.",
+      "materials": "Sliding mirrored wardrobes, a floating study desk with overhead storage, soft cove lighting, and tonal soft furnishings.",
+      "outcome": "A multi-purpose bedroom layout that gave the client a home-office corner without sacrificing bedroom calm.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "Corona"
+      ],
+      "draft": true
+    },
+    {
+      "id": "logistics-exhibition-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Logistics Exhibition Stall",
+      "image": "assets/projects/logistics-exhibition-stall.webp",
+      "alt": "Exhibition stall for a logistics company featuring a large container-train backdrop graphic and bar-height seating",
+      "objective": "Translate a global freight/logistics story into an immersive corner stall rather than a text-heavy panel display.",
+      "approach": "Wrapped one full wall in a cinematic container-train backdrop and paired it with bar-height seating to encourage standing conversations.",
+      "materials": "Large-format backlit photo wall, gloss reception counter, pendant lighting, and high stools.",
+      "outcome": "A visually immersive stall that turned a logistics narrative into a photo-worthy backdrop.",
+      "software": [
+        "3ds Max",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "bank-mini-branch-interior",
+      "category": "atm",
+      "categoryLabel": "Banking & ATM Infrastructure",
+      "subcategory": "Mini Branch",
+      "title": "Bank Mini-Branch Interior",
+      "image": "assets/projects/bank-mini-branch-interior.webp",
+      "alt": "Interior of a bank mini-branch with a self-service ATM row, passbook kiosk, and staffed counter",
+      "objective": "Lay out a compact mini-branch combining self-service banking, a passbook-printing kiosk, and a staffed counter within a narrow floor plate.",
+      "approach": "Sequenced the customer journey from entry to counter, positioning self-service machines along a feature wall to keep the queueing path clear.",
+      "materials": "Backlit feature wall graphics, frosted glass partitions, recessed ceiling lighting, and a dark wood-grain service counter.",
+      "outcome": "A walkthrough-ready interior that helped the client validate machine placement and counter ergonomics before fit-out.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "Corona/V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "pharma-polymers-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Pharma Polymers Exhibition Stall",
+      "image": "assets/projects/pharma-polymers-stall.webp",
+      "alt": "Large exhibition stall with a sweeping curved red-and-white fascia and multiple product zones",
+      "objective": "Design a long-frontage stall covering several product lines under one continuous architectural fascia.",
+      "approach": "Used a sweeping curved header to visually tie multiple sub-zones together while giving each product line its own framed display bay.",
+      "materials": "Curved gloss-laminate fascia, hexagonal accent panels, planters for softening, and an integrated media screen.",
+      "outcome": "A cohesive multi-zone stall design approved in a single review round thanks to the full 3D walk-through.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "kids-play-activity-zone",
+      "category": "kids",
+      "categoryLabel": "Kids & Play Spaces",
+      "subcategory": "Play Zone",
+      "title": "Children's Play & Activity Zone",
+      "image": "assets/projects/kids-play-activity-zone.webp",
+      "alt": "Commercial children's play area with a traffic-themed floor pattern, ride-on toy cars, and a colourful nature mural",
+      "objective": "Design a safe, supervised play corridor for a commercial space, themed around traffic and nature to encourage active, imaginative play.",
+      "approach": "Used a painted road-and-crossing floor pattern to organise circulation, framed by low soft-edged seating walls and bright mural panels at child eye-level.",
+      "materials": "Themed vinyl flooring graphics, soft-edged low partition seating, mural wall art, and ride-on play vehicles.",
+      "outcome": "An engaging, easy-to-supervise play zone concept ready for a commercial fit-out.",
+      "software": [
+        "3ds Max",
+        "CorelDRAW",
+        "Corona"
+      ],
+      "draft": true
+    },
+    {
+      "id": "gaming-technology-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Gaming Technology Exhibition Stall",
+      "image": "assets/projects/gaming-technology-stall.webp",
+      "alt": "Futuristic gaming-technology exhibition stall at night with neon blue floor edge lighting and illuminated tower displays",
+      "objective": "Design an after-dark, tech-forward stall for a gaming brand where lighting itself is the main design material.",
+      "approach": "Used tall illuminated towers and a glowing floor perimeter to create a moody, immersive arrival sequence rather than a flat-lit daytime stall.",
+      "materials": "Edge-lit acrylic flooring, backlit tower graphics, lounge seating, and accent screen displays.",
+      "outcome": "A night-mode lighting concept validated in render before committing to on-site rigging.",
+      "software": [
+        "3ds Max",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
       "id": "metro-atm-kiosk",
       "category": "atm",
       "categoryLabel": "Banking & ATM Infrastructure",
@@ -64,153 +176,21 @@ window.SITE_DATA = {
       "draft": true
     },
     {
-      "id": "bank-mini-branch-interior",
-      "category": "atm",
-      "categoryLabel": "Banking & ATM Infrastructure",
-      "subcategory": "Mini Branch",
-      "title": "Bank Mini-Branch Interior",
-      "image": "assets/projects/bank-mini-branch-interior.webp",
-      "alt": "Interior of a bank mini-branch with a self-service ATM row, passbook kiosk, and staffed counter",
-      "objective": "Lay out a compact mini-branch combining self-service banking, a passbook-printing kiosk, and a staffed counter within a narrow floor plate.",
-      "approach": "Sequenced the customer journey from entry to counter, positioning self-service machines along a feature wall to keep the queueing path clear.",
-      "materials": "Backlit feature wall graphics, frosted glass partitions, recessed ceiling lighting, and a dark wood-grain service counter.",
-      "outcome": "A walkthrough-ready interior that helped the client validate machine placement and counter ergonomics before fit-out.",
-      "software": [
-        "AutoCAD",
-        "3ds Max",
-        "Corona/V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "industrial-fasteners-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Industrial Fasteners Exhibition Stall",
-      "image": "assets/projects/industrial-fasteners-stall.webp",
-      "alt": "Trade-show stall for an industrial fasteners company with a hexagonal product display column",
-      "objective": "Design a trade-show stall that turns small industrial components into an eye-catching centrepiece visitors will stop for.",
-      "approach": "Built a stacked hexagon display column as the visual anchor, framed by backlit product panels and a corner meeting nook.",
-      "materials": "Two-tone gloss laminate, backlit photo panels, modular seating, and accent floor lighting.",
-      "outcome": "A stall concept the client could review and approve remotely before booking show-floor fabrication.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "pharmaceutical-exhibition-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Pharmaceutical Exhibition Stall",
-      "image": "assets/projects/pharmaceutical-exhibition-stall.webp",
-      "alt": "Dual-zone pharmaceutical exhibition stall with a shared reception counter and two branded wings",
-      "objective": "House two related pharma divisions on one shared footprint without either brand losing visual identity.",
-      "approach": "Split the stall into two symmetrical wings around a central shared reception, each with its own colour accent and lightbox graphics.",
-      "materials": "Glass-front display shelving, fabric lightboxes, a wood-veneer reception counter, and recessed ceiling coves.",
-      "outcome": "A unified yet distinct two-brand layout, finalised in 3D before the physical build.",
+      "id": "themed-kids-bedroom",
+      "category": "residential",
+      "categoryLabel": "Residential Interiors",
+      "subcategory": "Bedroom",
+      "title": "Themed Kids' Bedroom",
+      "image": "assets/projects/themed-kids-bedroom.webp",
+      "alt": "Playful kids' bedroom with a scalloped wardrobe, a cloud-and-character accent wall, and a printed bedspread",
+      "objective": "Design a bedroom that feels playful and imaginative to a child while still being practical storage for a parent.",
+      "approach": "Built the fun factor into the architecture itself, scalloped wardrobe shutters and a layered character headboard, so the room would not need constant re-decorating as taste changes.",
+      "materials": "Scalloped-edge wardrobe shutters, a backlit character accent wall, a layered plywood headboard, and printed soft furnishings.",
+      "outcome": "A characterful kids' room concept balancing playfulness with long-term storage practicality.",
       "software": [
         "AutoCAD",
         "3ds Max",
         "Corona"
-      ],
-      "draft": true
-    },
-    {
-      "id": "pharma-polymers-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Pharma Polymers Exhibition Stall",
-      "image": "assets/projects/pharma-polymers-stall.webp",
-      "alt": "Large exhibition stall with a sweeping curved red-and-white fascia and multiple product zones",
-      "objective": "Design a long-frontage stall covering several product lines under one continuous architectural fascia.",
-      "approach": "Used a sweeping curved header to visually tie multiple sub-zones together while giving each product line its own framed display bay.",
-      "materials": "Curved gloss-laminate fascia, hexagonal accent panels, planters for softening, and an integrated media screen.",
-      "outcome": "A cohesive multi-zone stall design approved in a single review round thanks to the full 3D walk-through.",
-      "software": [
-        "AutoCAD",
-        "3ds Max",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "industrial-automation-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Industrial Automation Exhibition Stall",
-      "image": "assets/projects/industrial-automation-stall.webp",
-      "alt": "Exhibition stall for an industrial automation company with media screens and a seating lounge",
-      "objective": "Present a technology-driven automation brand through a clean, screen-led stall rather than dense product clutter.",
-      "approach": "Centred the stall on a casual seating lounge framed by large media panels, letting video content carry the product story.",
-      "materials": "Backlit logo signage, dark accent panelling, a literature display unit, and planter greenery.",
-      "outcome": "A media-forward stall concept that prioritised visitor conversation over shelf displays.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "specialty-chemicals-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Specialty Chemicals Exhibition Stall",
-      "image": "assets/projects/specialty-chemicals-stall.webp",
-      "alt": "Open island exhibition stall for a specialty chemicals company with a circular-economy infographic and meeting tables",
-      "objective": "Build an open, walk-in island stall that communicates a sustainability message alongside product information.",
-      "approach": "Kept the footprint fully open on all sides with a large circular-process infographic as the key visual, supported by casual meeting tables.",
-      "materials": "Tension-fabric graphic walls, a branded reception counter, and round bistro seating.",
-      "outcome": "An accessible, message-led stall layout signed off quickly thanks to the clear sightlines shown in render.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "logistics-exhibition-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Logistics Exhibition Stall",
-      "image": "assets/projects/logistics-exhibition-stall.webp",
-      "alt": "Exhibition stall for a logistics company featuring a large container-train backdrop graphic and bar-height seating",
-      "objective": "Translate a global freight/logistics story into an immersive corner stall rather than a text-heavy panel display.",
-      "approach": "Wrapped one full wall in a cinematic container-train backdrop and paired it with bar-height seating to encourage standing conversations.",
-      "materials": "Large-format backlit photo wall, gloss reception counter, pendant lighting, and high stools.",
-      "outcome": "A visually immersive stall that turned a logistics narrative into a photo-worthy backdrop.",
-      "software": [
-        "3ds Max",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "data-centre-infrastructure-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Data-Centre Infrastructure Island Stall",
-      "image": "assets/projects/data-centre-infrastructure-stall.webp",
-      "alt": "Large open island exhibition stall for data-centre infrastructure with a central wood-clad reception tower",
-      "objective": "Plan a large-format open-island stall that keeps multiple seating clusters and a tall central reception tower legible from every aisle.",
-      "approach": "Anchored the layout on a tall wood-clad reception tower visible from all four sides, surrounding it with café-style seating pods for casual meetings.",
-      "materials": "Wood-veneer reception tower, modular café seating, tension-fabric graphic panels, and accent spot lighting.",
-      "outcome": "A scalable island-stall plan that balanced open circulation with multiple simultaneous meeting zones.",
-      "software": [
-        "AutoCAD",
-        "3ds Max",
-        "V-Ray"
       ],
       "draft": true
     },
@@ -230,100 +210,6 @@ window.SITE_DATA = {
         "3ds Max",
         "CorelDRAW",
         "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "wires-cables-stall-isometric",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Wires & Cables Exhibition Stall",
-      "image": "assets/projects/wires-cables-stall-isometric.webp",
-      "alt": "Isometric top-down view of a multi-room wires and cables exhibition stall with a red carpeted central aisle",
-      "objective": "Plan a multi-room stall with a private meeting cabin, open display bays, and a strong wayfinding spine through a busy show floor.",
-      "approach": "Worked top-down in isometric view to test traffic flow first, then ran a bold red carpet spine through the centre to pull visitors from the entrance to the back cabin.",
-      "materials": "Red feature flooring, glass-fronted display cases, a private glazed meeting room, and directory signage.",
-      "outcome": "A traffic-tested floor plan that resolved circulation issues before the stall was ever built.",
-      "software": [
-        "AutoCAD",
-        "3ds Max",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "electrical-solutions-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Electrical Solutions Exhibition Stall",
-      "image": "assets/projects/electrical-solutions-stall.webp",
-      "alt": "Dual-zone electrical engineering exhibition stall with red accent graphics and a green-lit transformer-fluid bay",
-      "objective": "Combine two related engineering product lines on one stall while keeping each zone's identity instantly readable from the aisle.",
-      "approach": "Split the frontage into two distinct colour-lit zones with a shared seating area at the centre, using sharp diagonal accent lines to direct the eye toward each entrance.",
-      "materials": "Diagonal red accent striping, green LED edge-lighting, photographic feature panels, and a shared lounge.",
-      "outcome": "Two clearly distinguishable product zones delivered within a single coordinated stall footprint.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "roofing-showroom-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Roofing Products Showroom Stall",
-      "image": "assets/projects/roofing-showroom-stall.webp",
-      "alt": "Exhibition stall shaped like a small house gable for a roof-tile showroom brand, with sample tile cladding",
-      "objective": "Make a roofing-products stall instantly recognisable on a crowded show floor by referencing the product itself in the architecture.",
-      "approach": "Shaped the stall's own roofline as a literal house gable and clad one full bay in the actual roof-tile finish being sold.",
-      "materials": "Sample roof-tile cladding, gloss laminate signage panels, an integrated TV display, and a corner reception desk.",
-      "outcome": "A self-explanatory stall form that communicated the product category before a visitor read a single word.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "gaming-technology-stall",
-      "category": "stall",
-      "categoryLabel": "Exhibition Stalls",
-      "subcategory": "Exhibition Stall",
-      "title": "Gaming Technology Exhibition Stall",
-      "image": "assets/projects/gaming-technology-stall.webp",
-      "alt": "Futuristic gaming-technology exhibition stall at night with neon blue floor edge lighting and illuminated tower displays",
-      "objective": "Design an after-dark, tech-forward stall for a gaming brand where lighting itself is the main design material.",
-      "approach": "Used tall illuminated towers and a glowing floor perimeter to create a moody, immersive arrival sequence rather than a flat-lit daytime stall.",
-      "materials": "Edge-lit acrylic flooring, backlit tower graphics, lounge seating, and accent screen displays.",
-      "outcome": "A night-mode lighting concept validated in render before committing to on-site rigging.",
-      "software": [
-        "3ds Max",
-        "V-Ray"
-      ],
-      "draft": true
-    },
-    {
-      "id": "living-room-art-wall",
-      "category": "residential",
-      "categoryLabel": "Residential Interiors",
-      "subcategory": "Living Room",
-      "title": "Living Room with Gallery Art Wall",
-      "image": "assets/projects/living-room-art-wall.webp",
-      "alt": "Spacious living room with a textured feature wall, framed gallery art, cove lighting, and a city-view balcony",
-      "objective": "Design an open-plan living and dining area that feels gallery-like while staying comfortable for daily family use.",
-      "approach": "Anchored the seating arrangement around a textured 3D feature wall and curated frame cluster, with cove lighting used to wash the ceiling rather than spotlight the floor.",
-      "materials": "3D-textured wall panelling, warm cove lighting, a wooden storage coffee table, and sheer-curtained glazing.",
-      "outcome": "A warm, editorial living space concept the client could furnish-shop against before move-in.",
-      "software": [
-        "AutoCAD",
-        "3ds Max",
-        "Corona"
       ],
       "draft": true
     },
@@ -366,17 +252,93 @@ window.SITE_DATA = {
       "draft": true
     },
     {
-      "id": "master-bedroom-suite",
+      "id": "roofing-showroom-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Roofing Products Showroom Stall",
+      "image": "assets/projects/roofing-showroom-stall.webp",
+      "alt": "Exhibition stall shaped like a small house gable for a roof-tile showroom brand, with sample tile cladding",
+      "objective": "Make a roofing-products stall instantly recognisable on a crowded show floor by referencing the product itself in the architecture.",
+      "approach": "Shaped the stall's own roofline as a literal house gable and clad one full bay in the actual roof-tile finish being sold.",
+      "materials": "Sample roof-tile cladding, gloss laminate signage panels, an integrated TV display, and a corner reception desk.",
+      "outcome": "A self-explanatory stall form that communicated the product category before a visitor read a single word.",
+      "software": [
+        "3ds Max",
+        "CorelDRAW",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "industrial-fasteners-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Industrial Fasteners Exhibition Stall",
+      "image": "assets/projects/industrial-fasteners-stall.webp",
+      "alt": "Trade-show stall for an industrial fasteners company with a hexagonal product display column",
+      "objective": "Design a trade-show stall that turns small industrial components into an eye-catching centrepiece visitors will stop for.",
+      "approach": "Built a stacked hexagon display column as the visual anchor, framed by backlit product panels and a corner meeting nook.",
+      "materials": "Two-tone gloss laminate, backlit photo panels, modular seating, and accent floor lighting.",
+      "outcome": "A stall concept the client could review and approve remotely before booking show-floor fabrication.",
+      "software": [
+        "3ds Max",
+        "CorelDRAW",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "wires-cables-stall-isometric",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Wires & Cables Exhibition Stall",
+      "image": "assets/projects/wires-cables-stall-isometric.webp",
+      "alt": "Isometric top-down view of a multi-room wires and cables exhibition stall with a red carpeted central aisle",
+      "objective": "Plan a multi-room stall with a private meeting cabin, open display bays, and a strong wayfinding spine through a busy show floor.",
+      "approach": "Worked top-down in isometric view to test traffic flow first, then ran a bold red carpet spine through the centre to pull visitors from the entrance to the back cabin.",
+      "materials": "Red feature flooring, glass-fronted display cases, a private glazed meeting room, and directory signage.",
+      "outcome": "A traffic-tested floor plan that resolved circulation issues before the stall was ever built.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "data-centre-infrastructure-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Data-Centre Infrastructure Island Stall",
+      "image": "assets/projects/data-centre-infrastructure-stall.webp",
+      "alt": "Large open island exhibition stall for data-centre infrastructure with a central wood-clad reception tower",
+      "objective": "Plan a large-format open-island stall that keeps multiple seating clusters and a tall central reception tower legible from every aisle.",
+      "approach": "Anchored the layout on a tall wood-clad reception tower visible from all four sides, surrounding it with café-style seating pods for casual meetings.",
+      "materials": "Wood-veneer reception tower, modular café seating, tension-fabric graphic panels, and accent spot lighting.",
+      "outcome": "A scalable island-stall plan that balanced open circulation with multiple simultaneous meeting zones.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "living-room-art-wall",
       "category": "residential",
       "categoryLabel": "Residential Interiors",
-      "subcategory": "Bedroom",
-      "title": "Master Bedroom with Study Nook",
-      "image": "assets/projects/master-bedroom-suite.webp",
-      "alt": "Master bedroom with a sliding mirrored wardrobe, an integrated study desk, and warm cove ceiling lighting",
-      "objective": "Combine a relaxed sleeping zone with a functional work-from-home corner inside a single bedroom footprint.",
-      "approach": "Positioned a compact study desk beside the wardrobe run so it reads as part of the joinery rather than a separate furniture addition, keeping the bed wall uncluttered.",
-      "materials": "Sliding mirrored wardrobes, a floating study desk with overhead storage, soft cove lighting, and tonal soft furnishings.",
-      "outcome": "A multi-purpose bedroom layout that gave the client a home-office corner without sacrificing bedroom calm.",
+      "subcategory": "Living Room",
+      "title": "Living Room with Gallery Art Wall",
+      "image": "assets/projects/living-room-art-wall.webp",
+      "alt": "Spacious living room with a textured feature wall, framed gallery art, cove lighting, and a city-view balcony",
+      "objective": "Design an open-plan living and dining area that feels gallery-like while staying comfortable for daily family use.",
+      "approach": "Anchored the seating arrangement around a textured 3D feature wall and curated frame cluster, with cove lighting used to wash the ceiling rather than spotlight the floor.",
+      "materials": "3D-textured wall panelling, warm cove lighting, a wooden storage coffee table, and sheer-curtained glazing.",
+      "outcome": "A warm, editorial living space concept the client could furnish-shop against before move-in.",
       "software": [
         "AutoCAD",
         "3ds Max",
@@ -385,17 +347,17 @@ window.SITE_DATA = {
       "draft": true
     },
     {
-      "id": "themed-kids-bedroom",
-      "category": "residential",
-      "categoryLabel": "Residential Interiors",
-      "subcategory": "Bedroom",
-      "title": "Themed Kids' Bedroom",
-      "image": "assets/projects/themed-kids-bedroom.webp",
-      "alt": "Playful kids' bedroom with a scalloped wardrobe, a cloud-and-character accent wall, and a printed bedspread",
-      "objective": "Design a bedroom that feels playful and imaginative to a child while still being practical storage for a parent.",
-      "approach": "Built the fun factor into the architecture itself, scalloped wardrobe shutters and a layered character headboard, so the room would not need constant re-decorating as taste changes.",
-      "materials": "Scalloped-edge wardrobe shutters, a backlit character accent wall, a layered plywood headboard, and printed soft furnishings.",
-      "outcome": "A characterful kids' room concept balancing playfulness with long-term storage practicality.",
+      "id": "pharmaceutical-exhibition-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Pharmaceutical Exhibition Stall",
+      "image": "assets/projects/pharmaceutical-exhibition-stall.webp",
+      "alt": "Dual-zone pharmaceutical exhibition stall with a shared reception counter and two branded wings",
+      "objective": "House two related pharma divisions on one shared footprint without either brand losing visual identity.",
+      "approach": "Split the stall into two symmetrical wings around a central shared reception, each with its own colour accent and lightbox graphics.",
+      "materials": "Glass-front display shelving, fabric lightboxes, a wood-veneer reception counter, and recessed ceiling coves.",
+      "outcome": "A unified yet distinct two-brand layout, finalised in 3D before the physical build.",
       "software": [
         "AutoCAD",
         "3ds Max",
@@ -404,40 +366,59 @@ window.SITE_DATA = {
       "draft": true
     },
     {
-      "id": "modular-kitchen-parallel-layout",
-      "category": "residential",
-      "categoryLabel": "Residential Interiors",
-      "subcategory": "Kitchen",
-      "title": "Modular Kitchen — Parallel Layout",
-      "image": "assets/projects/modular-kitchen-parallel-layout.webp",
-      "alt": "Two-tone modular kitchen in a parallel layout with overhead cabinetry, a chimney hood, and open display shelving",
-      "objective": "Maximise storage and counter workflow in a compact parallel kitchen without losing a sense of openness to the adjoining room.",
-      "approach": "Split the cabinetry into two tones to break up the long run visually, and used open shelving near the cooking zone to keep everyday items within easy reach.",
-      "materials": "High-gloss laminate shutters, a granite countertop, an integrated chimney hood, and open wood shelving.",
-      "outcome": "A functional, two-tone kitchen plan the client used directly for cabinetry fabrication.",
+      "id": "specialty-chemicals-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Specialty Chemicals Exhibition Stall",
+      "image": "assets/projects/specialty-chemicals-stall.webp",
+      "alt": "Open island exhibition stall for a specialty chemicals company with a circular-economy infographic and meeting tables",
+      "objective": "Build an open, walk-in island stall that communicates a sustainability message alongside product information.",
+      "approach": "Kept the footprint fully open on all sides with a large circular-process infographic as the key visual, supported by casual meeting tables.",
+      "materials": "Tension-fabric graphic walls, a branded reception counter, and round bistro seating.",
+      "outcome": "An accessible, message-led stall layout signed off quickly thanks to the clear sightlines shown in render.",
       "software": [
-        "AutoCAD",
         "3ds Max",
-        "Corona"
+        "CorelDRAW",
+        "V-Ray"
       ],
       "draft": true
     },
     {
-      "id": "modular-kitchen-alternate-view",
-      "category": "residential",
-      "categoryLabel": "Residential Interiors",
-      "subcategory": "Kitchen",
-      "title": "Modular Kitchen — Alternate Elevation",
-      "image": "assets/projects/modular-kitchen-alternate-view.webp",
-      "alt": "Alternate elevation view of a modern modular kitchen showing storage and counter detailing",
-      "objective": "Provide a second elevation of the same modular kitchen so the client could review storage and counter detailing from every angle before sign-off.",
-      "approach": "Re-rendered the kitchen model from a complementary viewpoint to surface details, handle profiles, backsplash junctions, that the primary view didn't fully show.",
-      "materials": "Matching laminate finishes, under-cabinet detailing, and coordinated counter and backsplash materials.",
-      "outcome": "A second confirmed elevation that removed ambiguity before fabrication began.",
+      "id": "industrial-automation-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Industrial Automation Exhibition Stall",
+      "image": "assets/projects/industrial-automation-stall.webp",
+      "alt": "Exhibition stall for an industrial automation company with media screens and a seating lounge",
+      "objective": "Present a technology-driven automation brand through a clean, screen-led stall rather than dense product clutter.",
+      "approach": "Centred the stall on a casual seating lounge framed by large media panels, letting video content carry the product story.",
+      "materials": "Backlit logo signage, dark accent panelling, a literature display unit, and planter greenery.",
+      "outcome": "A media-forward stall concept that prioritised visitor conversation over shelf displays.",
       "software": [
-        "AutoCAD",
         "3ds Max",
-        "Corona"
+        "CorelDRAW",
+        "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "electrical-solutions-stall",
+      "category": "stall",
+      "categoryLabel": "Exhibition Stalls",
+      "subcategory": "Exhibition Stall",
+      "title": "Electrical Solutions Exhibition Stall",
+      "image": "assets/projects/electrical-solutions-stall.webp",
+      "alt": "Dual-zone electrical engineering exhibition stall with red accent graphics and a green-lit transformer-fluid bay",
+      "objective": "Combine two related engineering product lines on one stall while keeping each zone's identity instantly readable from the aisle.",
+      "approach": "Split the frontage into two distinct colour-lit zones with a shared seating area at the centre, using sharp diagonal accent lines to direct the eye toward each entrance.",
+      "materials": "Diagonal red accent striping, green LED edge-lighting, photographic feature panels, and a shared lounge.",
+      "outcome": "Two clearly distinguishable product zones delivered within a single coordinated stall footprint.",
+      "software": [
+        "3ds Max",
+        "CorelDRAW",
+        "V-Ray"
       ],
       "draft": true
     },
@@ -461,25 +442,6 @@ window.SITE_DATA = {
       "draft": true
     },
     {
-      "id": "kids-play-activity-zone",
-      "category": "kids",
-      "categoryLabel": "Kids & Play Spaces",
-      "subcategory": "Play Zone",
-      "title": "Children's Play & Activity Zone",
-      "image": "assets/projects/kids-play-activity-zone.webp",
-      "alt": "Commercial children's play area with a traffic-themed floor pattern, ride-on toy cars, and a colourful nature mural",
-      "objective": "Design a safe, supervised play corridor for a commercial space, themed around traffic and nature to encourage active, imaginative play.",
-      "approach": "Used a painted road-and-crossing floor pattern to organise circulation, framed by low soft-edged seating walls and bright mural panels at child eye-level.",
-      "materials": "Themed vinyl flooring graphics, soft-edged low partition seating, mural wall art, and ride-on play vehicles.",
-      "outcome": "An engaging, easy-to-supervise play zone concept ready for a commercial fit-out.",
-      "software": [
-        "3ds Max",
-        "CorelDRAW",
-        "Corona"
-      ],
-      "draft": true
-    },
-    {
       "id": "commercial-building-exterior",
       "category": "exterior",
       "categoryLabel": "Exterior Architecture",
@@ -495,6 +457,25 @@ window.SITE_DATA = {
         "AutoCAD",
         "3ds Max",
         "V-Ray"
+      ],
+      "draft": true
+    },
+    {
+      "id": "modular-kitchen-parallel-layout",
+      "category": "residential",
+      "categoryLabel": "Residential Interiors",
+      "subcategory": "Kitchen",
+      "title": "Modular Kitchen — Parallel Layout",
+      "image": "assets/projects/modular-kitchen-parallel-layout.webp",
+      "alt": "Two-tone modular kitchen in a parallel layout with overhead cabinetry, a chimney hood, and open display shelving",
+      "objective": "Maximise storage and counter workflow in a compact parallel kitchen without losing a sense of openness to the adjoining room.",
+      "approach": "Split the cabinetry into two tones to break up the long run visually, and used open shelving near the cooking zone to keep everyday items within easy reach.",
+      "materials": "High-gloss laminate shutters, a granite countertop, an integrated chimney hood, and open wood shelving.",
+      "outcome": "A functional, two-tone kitchen plan the client used directly for cabinetry fabrication.",
+      "software": [
+        "AutoCAD",
+        "3ds Max",
+        "Corona"
       ],
       "draft": true
     }

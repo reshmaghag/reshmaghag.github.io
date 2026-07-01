@@ -59,8 +59,11 @@
     );
   }
 
+  var currentFilteredIndices = [];
+
   function renderGallery(filter) {
     var items = DATA.projects.filter(function (p) { return filter === 'all' || p.category === filter; });
+    currentFilteredIndices = items.map(function (p) { return DATA.projects.indexOf(p); });
     gallery.innerHTML = items.map(function (p) {
       var globalIndex = DATA.projects.indexOf(p);
       return projectCardHTML(p, globalIndex);
@@ -139,8 +142,10 @@
   }
 
   function step(delta) {
-    var next = (currentIndex + delta + DATA.projects.length) % DATA.projects.length;
-    fillLightbox(next);
+    var pos = currentFilteredIndices.indexOf(currentIndex);
+    if (pos === -1) pos = 0;
+    var nextPos = (pos + delta + currentFilteredIndices.length) % currentFilteredIndices.length;
+    fillLightbox(currentFilteredIndices[nextPos]);
   }
 
   function onLightboxKeydown(e) {

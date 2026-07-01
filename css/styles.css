@@ -382,6 +382,7 @@ textarea:focus-visible,
   background: linear-gradient(180deg, rgba(34,37,43,0) 35%, rgba(34,37,43,0.85) 100%);
   opacity: 0;
   transition: opacity 280ms ease;
+  pointer-events: none;
 }
 .masonry-item:hover .masonry-overlay,
 .masonry-item:focus-within .masonry-overlay {
